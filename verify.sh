@@ -17,3 +17,4 @@ cat /etc/hosts | while read ip nume rest; do
 done
 
 
+#Vlad Tudosa
